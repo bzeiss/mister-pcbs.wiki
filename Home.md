@@ -10,4 +10,4 @@ Feedback is always very welcome :smile: Feel free to ask question in the [discus
 
 # PCBs
 
-* Midi PCB
+* [[Midi PCB]]
