@@ -8,6 +8,6 @@ Be smart. Don't just trust the stuff I offer for download here. Take a look at t
 
 Feedback is always very welcome :smile: Feel free to ask question in the [discussions](https://github.com/bzeiss/mister-pcbs/discussions).
 
-# PCBs
+# Projects
 
 * [[Midi PCB]]
