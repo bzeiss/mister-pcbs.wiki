@@ -7,7 +7,7 @@ This is a PCB for the Mister FPGA that extends midi functionality through the US
 <p float="left">
   <img src="https://user-images.githubusercontent.com/884834/132215326-3aca588a-d103-4381-a1b3-bc4a5d4aca4b.png" width="650">
   <img src="https://user-images.githubusercontent.com/884834/132215819-9e92a566-bedc-47fa-956c-ae22fc4e4931.jpg" width="650">
-  <img src="https://user-images.githubusercontent.com/884834/132215739-6172dcc0-fc90-4df5-830a-d9d2765d3e1a.jpg" width="650">
+  <img src="https://user-images.githubusercontent.com/884834/162507621-47279b0c-8617-4991-9e3b-716e03921d3e.jpg" width="650">
 </p>
 
 ### Schematic, Layout and Gerbers
