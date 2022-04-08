@@ -12,7 +12,7 @@ This is a PCB for the Mister FPGA that extends midi functionality through the US
 
 ### Schematic, Layout and Gerbers
 
-* [Schematic](https://github.com/bzeiss/mister-pcbs/raw/main/mister-midi-pcb/pdf/mister-midi-pcb-layout.pdf)
+* [Schematic](https://github.com/bzeiss/mister-pcbs/raw/main/mister-midi-pcb/pdf/mister-midi-pcb-schematic.pdf)
 * [PCB Layout](https://github.com/bzeiss/mister-pcbs/raw/main/mister-midi-pcb/pdf/mister-midi-pcb-layout.pdf)
 * [Gerber](https://github.com/bzeiss/mister-pcbs/blob/main/mister-midi-pcb/gerber/mister-midi-pcb-v1.11.zip)
 
