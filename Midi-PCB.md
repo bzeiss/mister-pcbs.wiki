@@ -1,6 +1,6 @@
 _Please read the [disclaimer](https://github.com/bzeiss/mister-pcbs/wiki) before consdering to use this._
 
-This is a PCB for the Mister FPGA that extends midi functionality through the USB port. Unlike other available solutions, it is designed to be mounted below the actual Mister stack. In addition, it has some LEDs for power, midi in and midi out signaling.
+This is a PCB for the Mister FPGA that extends midi functionality through the Mister user port. It requires a Mister I/O board for that. Unlike other available solutions, it is designed to be mounted below the actual Mister stack. In addition, it has some LEDs for power, midi in and midi out signaling.
 
 ### Images
 
