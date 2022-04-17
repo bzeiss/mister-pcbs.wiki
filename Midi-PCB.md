@@ -51,4 +51,4 @@ In that case, there are just four through-hole parts left to solder (User port U
 Make sure you get the right footprints.
 
 ### Where can I get this?
-The project is open-source and DIY. You can therefore build your own adapter and even sell them if you want. If you don't want to build one for yourself and are located in the EU, you are welcome to contact me. I may build one on demand if I have the time.
+The project is open-source and DIY. You can therefore build your own and even sell them if you want. If you don't want to build one for yourself and are located in the EU, you are welcome to contact me. I may build one on demand if I have the time.
