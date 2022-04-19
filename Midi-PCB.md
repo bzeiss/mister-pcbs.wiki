@@ -35,7 +35,7 @@ This is a PCB for the Mister FPGA that extends midi functionality through the Mi
 | 1             | D3                      | 0805 LED blue                             | yes                |
 | 1             | D4                      | 0805 led white                            | yes                |
 | 1             | U3                      | LM1117-3.3                                | yes                |
-| 1             | J2                      | [USB3 Type-A connector](https://www.reichelt.de/de/en/usb-3-0-type-a-socket-fis-usb-3-a-90-p304019.html?&trstct=pol_1&nbc=1) - note: exact model untested!                     | no                 |
+| 1             | J2                      | [USB3 Type-A connector](https://www.reichelt.de/de/en/usb-3-0-type-a-socket-fis-usb-3-a-90-p304019.html) - note: exact model untested!                     | no                 |
 | 3             | J1,J3,J4                | [DIN5 Midi connector](https://www.reichelt.de/de/en/din-socket-5-pin-semi-circular-printed-version-mabp-5s-p11178.html)                       | no                 |
 
 ### Build instructions
